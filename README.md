@@ -1,10 +1,14 @@
 # AI-Assisted Investment Research Portfolio
 
-**Heesik Shin | Independent research | Work in progress | 27 November 2026**
+**Heesik Shin | Independent research | Work in progress | 29 November 2026**
 
 Finance-led, human-directed research using AI-assisted implementation. This portfolio brings together equity screening and valuation, quantitative strategy validation, and controlled research automation. The objective is to turn investment hypotheses into reviewable evidence—not to claim proven alpha or a fully deployed autonomous investment platform.
 
 ## Start here
+
+**[Interactive project portfolio (Korean)](https://godtang-blip.github.io/investment-research-portfolio/)** — Browser-based walkthrough of the asset management research system, operational evidence and financial product prototype. The interactive console replays selected records, not a live service.
+
+[Detailed project evidence and limitations](portfolio/AUTONOMOUS_AI_ASSET_MANAGEMENT.md) · [HTML source](index.html)
 
 | Document | Scope |
 | --- | --- |
@@ -22,6 +26,23 @@ Finance-led, human-directed research using AI-assisted implementation. This port
 | [Autonomous Quant R&D](portfolio/Autonomous_Quant_RD_Portfolio_EN_V1.1.pdf) | Local Phase 2B prototype: 200 regression tests passed, 260 prior evaluation fingerprints preserved, two mock research cycles and four logistic models fitted on synthetic data. Only one of four economic evaluation folds met criteria; no strategy was promoted. |
 | Paper-research infrastructure | Paper-only workflows are documented; adaptive BTC/USD prospective execution remains gated by data rights, pilots, reconciliation and explicit approval. No claim of live trading or validated investment performance. |
 
+## Autonomous AI-Assisted Asset Management System — latest operational update
+
+**29 November 2026 | Operational prototype; development ongoing**
+
+The project connects investment research, controlled AI-assisted development, independent validation, paper operations and messaging-based monitoring. A separate financial research terminal explores potential user-facing applications of the research infrastructure. Early access has been offered to a small group, but repeat usage, customer demand and willingness to pay remain unverified.
+
+| Milestone | Evidence and limitation |
+| --- | --- |
+| Operational monitoring | Latest Windows acceptance recorded 4/4 health and progress responses within three seconds; report access and two atomic replacements were verified. |
+| Background development | Existing scheduled worker connected to 3 of 6 project scopes; three approved batches supplied. Reboot recovery is not yet verified. |
+| Independent validation | Release report records 81 focused tests and 16/16 Docker reference cases for two BTC-related contracts. These are not evidence of a new native-model candidate or a production defect fix. Prior local-model review evidence is separately retained. |
+| Current development bottleneck | All three new tasks require difficulty level 2; both approved local models are level 1. No new execution attempts or development reservations at the runtime check. A subsequent revision is in progress, not deployed. |
+| Investment research | One existing historical development evaluation; no confirmed independent out-of-sample pass or newly promoted strategy. Repeated structurally duplicate hypotheses triggered a cooldown. |
+| Overall operational acceptance | 4 PASS / 4 PENDING (one unsupported hosted-model check excluded). This is not a project completion percentage or investment performance measure. |
+
+The next milestones are native-model execution and independent verification, continuing task discovery, authorized real-data research, paper-operation reporting integration, and user-activity-aware resource control. Source basis: private operating acceptance and runtime diagnostics dated 29 November 2026, release handoff and selected messaging records. No private source code, account details or credentials are published.
+
 ## Research approach
 
 1. Define a financial question and the assumptions to test.
@@ -37,7 +58,7 @@ I define research questions, system requirements, priorities, validation policy 
 ## Current limitations and next milestones
 
 - Close data-rights, survivorship-bias and independent out-of-sample validation gaps.
-- Verify live AI integration and private notification delivery; validate prospective paper execution before enabling schedules.
+- Extend verified local AI integration and private notification delivery to the remaining project scopes; establish productive autonomous development, reboot recovery and prospective paper execution evidence before expanding operating approval.
 - Deepen quantitative research and direct understanding of implementation logic.
 
-The R&D metrics describe local synthetic testing, not investment returns or an external audit. Private source code, strategy parameters, restricted data, account details and credentials are not included. This portfolio is independent research, not investment advice or a representation of institutional affiliation.
+The Phase 2B R&D metrics describe local synthetic testing; the latest operational metrics describe device-level acceptance and reference tests. Neither represents investment returns or an external audit. Private source code, strategy parameters, restricted data, account details and credentials are not included. This portfolio is independent research, not investment advice or a representation of institutional affiliation.
