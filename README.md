@@ -1,6 +1,6 @@
 # AI-Assisted Investment Research Portfolio
 
-**Heesik Shin | Independent research | Work in progress | 29 November 2026**
+**Heesik Shin | Independent research | Work in progress | 2 December 2026**
 
 Finance-led, human-directed research using AI-assisted implementation. This portfolio brings together equity screening and valuation, quantitative strategy validation, and controlled research automation. The objective is to turn investment hypotheses into reviewable evidence—not to claim proven alpha or a fully deployed autonomous investment platform.
 
@@ -15,6 +15,19 @@ Finance-led, human-directed research using AI-assisted implementation. This port
 | [Integrated Investment Research Portfolio (EN, V1.1)](portfolio/AI_Assisted_Investment_Research_Portfolio_v1.1.pdf) | Eight-page overview of the research portfolio, evidence, contribution and limitations. |
 | [Autonomous Quant R&D Portfolio (EN, V1.1)](portfolio/Autonomous_Quant_RD_Portfolio_EN_V1.1.pdf) | Detailed research infrastructure design, Phase 2B prototype evidence and governance. |
 | [DB HiTek Equity Research Report (KO)](https://github.com/godtang-blip/ai-quant-asia-garp-research/blob/main/case-studies/db-hitek/db-hitek-equity-research-2026-11-20.pdf) | Fundamental research and valuation case; the published report concludes Watch. |
+
+## Equity research: ranking, selection and final judgment
+
+The Asia GARP screen ranks companies for **further investigation**, not for purchase. In the archived 19 November 2026 snapshot replay (vendor financials, `SNAPSHOT_REPLAY_NOT_LIVE`), **439 of 500 usable financial records** received a score out of 100.
+
+| Rank | Company | Ticker | Score | Selection note |
+|---:|---|---|---:|---|
+| 1 | TSMC | 2330.TW | 80.55 | Highest score. No deep-dive research was performed on it. |
+| 2 | DB HiTek | 000990.KS | 77.15 | Selected as the case study: existing watchlist name, 90% score coverage, testable capacity-expansion thesis. |
+
+Only the top two rows are published; the ten-row source shortlist contains vendor data that cannot be redistributed. The score weights growth (25%), profitability (20%), valuation (25%), resilience (20%) and momentum (10%), excludes names below 65% metric coverage, and is **not calibrated to expected returns**.
+
+**DB HiTek — final judgment: Watch, defer initiating a position.** Company disclosures cite Q3 2026 consolidated sales of KRW 403.4bn and operating profit of KRW 90.0bn; the report cites a KRW 68,500 close (20 November 2026). A conditional partial valuation produced KRW 59,458 / 67,254 / 73,851 per share (bear/base/bull), i.e. −13.2% / −1.8% / +7.8% against that close. No margin of safety was established, so no target price was set. Independent WACC and terminal-capex checks, subsidiary, non-controlling-interest and exchangeable-bond values, and primary-filing re-verification remain open. [Full case summary](https://github.com/godtang-blip/ai-quant-asia-garp-research/tree/main/case-studies/db-hitek) · [screening and DCF evidence](https://github.com/godtang-blip/ai-quant-asia-garp-research/blob/main/case-studies/db-hitek/screening_evidence.md)
 
 ## Selected research evidence
 
